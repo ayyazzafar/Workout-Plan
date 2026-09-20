@@ -120,6 +120,7 @@
   color: var(--gray-600);
   margin: 0;
   line-height: 1.6;
+  white-space: pre-line; /* honour \n in warm-up / cool-down text so steps can be on their own lines */
 }
 
 .exercise-list-modal h4 {
